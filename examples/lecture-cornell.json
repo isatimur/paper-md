@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "cornell",
+  "title": "Lecture notes",
+  "header": ["Name", "Course", "Date"],
+  "paper": "a4",
+  "pages": 2,
+  "theme": "bluebook"
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "storyboard",
+  "title": "Harbour Lights",
+  "header": ["Scene", "Shot list", "Director"],
+  "paper": "a4",
+  "orientation": "landscape",
+  "aspect": "16:9",
+  "pages": 2,
+  "theme": "graphite"
+}

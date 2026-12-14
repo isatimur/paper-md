@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>paper</title>
+  <rect x="11" y="5" width="42" height="54" rx="4" fill="#ffffff" stroke="#ea5a52" stroke-width="4"/>
+  <path d="M18 20h28M18 30h28M18 40h28M18 50h16" stroke="#6f9ad6" stroke-width="3" stroke-linecap="round"/>
+</svg>

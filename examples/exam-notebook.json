@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "lined-college",
+  "title": "Exam practice",
+  "header": ["Name", "Subject", "Date"],
+  "paper": "letter",
+  "pages": 2,
+  "theme": "legal"
+}

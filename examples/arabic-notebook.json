@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "lined-wide",
+  "title": "دفتر الملاحظات",
+  "header": ["الاسم", "التاريخ"],
+  "paper": "a5",
+  "pages": 1,
+  "lang": "ar",
+  "theme": "legal"
+}

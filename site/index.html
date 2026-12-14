@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper · Ask for any ruled, grid or dotted paper, get it exact and ready to print.</title>
+<meta name="description" content="Ask for any ruled, grid or dotted paper, get it exact and ready to print. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/paper-md/">
+<meta name="theme-color" content="#f6f5f1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Paper">
+<meta property="og:description" content="Ask for any ruled, grid or dotted paper, get it exact and ready to print.">
+<meta property="og:url" content="https://isatimur.github.io/paper-md/">
+<meta property="og:image" content="https://isatimur.github.io/paper-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Paper: fanned sheets of graph, dot, music and ruled paper.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="paper home">paper</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#papers">Papers</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/paper-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <svg class="leaves" aria-hidden="true" viewBox="0 0 900 520" preserveAspectRatio="xMinYMin slice">
+      <defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="16"/></filter></defs>
+      <g filter="url(#soft)" fill="#2c3a2a" opacity=".1">
+        <ellipse cx="130" cy="70" rx="120" ry="36" transform="rotate(32 130 70)"/>
+        <ellipse cx="330" cy="40" rx="130" ry="30" transform="rotate(18 330 40)"/>
+        <ellipse cx="520" cy="120" rx="140" ry="34" transform="rotate(40 520 120)"/>
+        <ellipse cx="260" cy="210" rx="110" ry="26" transform="rotate(28 260 210)"/>
+        <ellipse cx="700" cy="60" rx="120" ry="28" transform="rotate(24 700 60)"/>
+        <ellipse cx="60" cy="230" rx="90" ry="24" transform="rotate(48 60 230)"/>
+      </g>
+    </svg>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1><span class="mark">paper</span><span class="pitch">Ask for any ruled, grid or dotted paper, get it exact and ready to print.</span></h1>
+        <p class="lede">An open-source agent skill and zero-dependency CLI. Five millimetres print as five millimetres.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Get started <span aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/paper-md">View on GitHub</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/paper-md render paper.json</code></p>
+      </div>
+      <div class="fan" aria-label="Five real sheets: graph, dots, music staff, calligraphy guides and ruled paper">
+        <a class="sheet s1" href="examples/engineering-graph-bluebook.html"><img src="shots/engineering-graph.jpg" width="1191" height="1684" alt="5 mm graph paper with a title block"></a>
+        <a class="sheet s2" href="examples/bullet-dots-bluebook.html"><img src="shots/bullet-dots.jpg" width="1191" height="1684" alt="A dot grid, one dot every 5 mm"></a>
+        <a class="sheet s3" href="examples/song-sketchbook-bluebook.html"><img src="shots/song-sketchbook.jpg" width="1191" height="1684" alt="Music staves with a treble clef"></a>
+        <a class="sheet s4" href="examples/italic-practice-bluebook.html"><img src="shots/italic-practice.jpg" width="1191" height="1684" alt="Calligraphy guides with slanted lines at 55 degrees"></a>
+        <a class="sheet s5" href="examples/exam-notebook-bluebook.html"><img src="shots/exam-notebook.jpg" width="1275" height="1650" alt="College ruled lines with a name and date header"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">Ask your agent. Print the page.</h2>
+      <blockquote class="ask">&ldquo;I need A4 calligraphy guides at 55 degrees for a 2 mm nib, and a music staff pad for the band.&rdquo;</blockquote>
+      <ol class="steps">
+        <li><b>Describe the paper.</b> Kind, size, line colour, margins and header fields. The agent asks only for what is missing.</li>
+        <li><b>It writes a small JSON file.</b> Then it validates the file and fixes every problem it finds.</li>
+        <li><b>It renders exact pages.</b> One HTML file, drawn in millimetres. Open it and print, or save it as PDF.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="papers" class="band" aria-labelledby="papers-title">
+    <div class="wrap">
+      <h2 id="papers-title">Sixteen kinds of paper</h2>
+      <p class="section-lede">Lined, graph, dots, isometric, hex, music, tab, calligraphy, Cornell, storyboard and planner. Every image is real output. Open one to see the page itself.</p>
+      <div class="kinds">
+        <figure><a href="examples/exam-notebook-bluebook.html"><img src="shots/exam-notebook.jpg" width="1275" height="1650" alt="College ruled paper"></a><figcaption><b>Lined</b> wide, college, narrow</figcaption></figure>
+        <figure><a href="examples/engineering-graph-bluebook.html"><img src="shots/engineering-graph.jpg" width="1191" height="1684" alt="5 mm graph paper"></a><figcaption><b>Graph</b> mm, 5 mm, inch, 1/4 inch</figcaption></figure>
+        <figure><a href="examples/millimetre-plot-bluebook.html"><img src="shots/millimetre-plot.jpg" width="1191" height="1684" alt="Millimetre graph paper in red"></a><figcaption><b>Millimetre plot</b> in your colour</figcaption></figure>
+        <figure><a href="examples/bullet-dots-bluebook.html"><img src="shots/bullet-dots.jpg" width="1191" height="1684" alt="Dot grid"></a><figcaption><b>Dot grid</b> 5 mm</figcaption></figure>
+        <figure><a href="examples/isometric-sketch-bluebook.html"><img src="shots/isometric-sketch.jpg" width="1191" height="1684" alt="Isometric grid of triangles"></a><figcaption><b>Isometric</b> 30, 90, 150 degrees</figcaption></figure>
+        <figure><a href="examples/hex-map-bluebook.html"><img src="shots/hex-map.jpg" width="1191" height="1684" alt="Hexagon grid"></a><figcaption><b>Hex grid</b> for maps and games</figcaption></figure>
+        <figure><a href="examples/song-sketchbook-bluebook.html"><img src="shots/song-sketchbook.jpg" width="1191" height="1684" alt="Music staves"></a><figcaption><b>Music staff</b> 7 mm staves</figcaption></figure>
+        <figure><a href="examples/guitar-tab-bluebook.html"><img src="shots/guitar-tab.jpg" width="1275" height="1650" alt="Guitar tab staves"></a><figcaption><b>Guitar tab</b> six strings</figcaption></figure>
+        <figure><a href="examples/italic-practice-bluebook.html"><img src="shots/italic-practice.jpg" width="1191" height="1684" alt="Calligraphy slant guides"></a><figcaption><b>Calligraphy</b> your angle, your nib</figcaption></figure>
+        <figure><a href="examples/lecture-cornell-bluebook.html"><img src="shots/lecture-cornell.jpg" width="1191" height="1684" alt="Cornell notes page"></a><figcaption><b>Cornell notes</b> cues, notes, summary</figcaption></figure>
+        <figure><a href="examples/short-film-storyboard-bluebook.html"><img src="shots/short-film-storyboard.jpg" width="1684" height="1191" alt="Storyboard frames, landscape"></a><figcaption><b>Storyboard</b> 16:9 frames</figcaption></figure>
+        <figure><a href="examples/week-planner-bluebook.html"><img src="shots/week-planner.jpg" width="1650" height="1275" alt="Weekly planner, landscape"></a><figcaption><b>Weekly planner</b> in your language</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">A theme sets the line colours and the header style. The same Cornell page, five ways.</p>
+      <div class="themes">
+        <figure><a href="examples/lecture-cornell-bluebook.html"><img src="shots/theme-bluebook.jpg" width="1191" height="1684" alt="Bluebook theme: pale blue rules with a coral header"></a><figcaption><b>bluebook</b> Pale blue rules, coral labels.</figcaption></figure>
+        <figure><a href="examples/lecture-cornell-engineer.html"><img src="shots/theme-engineer.jpg" width="1191" height="1684" alt="Engineer theme: green pad paper with a boxed monospace title block"></a><figcaption><b>engineer</b> Green pad, boxed title block.</figcaption></figure>
+        <figure><a href="examples/lecture-cornell-graphite.html"><img src="shots/theme-graphite.jpg" width="1191" height="1684" alt="Graphite theme: pencil grey rules with an italic serif header"></a><figcaption><b>graphite</b> Pencil grey, serif header.</figcaption></figure>
+        <figure><a href="examples/lecture-cornell-rosewood.html"><img src="shots/theme-rosewood.jpg" width="1191" height="1684" alt="Rosewood theme: rose rules with a plum serif header"></a><figcaption><b>rosewood</b> Rose rules, plum serif.</figcaption></figure>
+        <figure><a href="examples/lecture-cornell-legal.html"><img src="shots/theme-legal.jpg" width="1191" height="1684" alt="Legal theme: yellow pad with blue rules and a handwritten header"></a><figcaption><b>legal</b> Yellow pad, handwritten header.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/paper-md
+/plugin install paper-md@paper-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/paper-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/paper-md render paper.json --out paper.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. <code>pdf</code> export needs Playwright; without it, print from the browser.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">paper</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/paper-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

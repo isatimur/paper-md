@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week planner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap">
+<style>
+@page{size:279.4mm 215.9mm;margin:0}
+:root{--page-w:279.4mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcddd9;min-height:100vh;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start;padding:32px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14)}
+.page svg{position:absolute;left:0;top:0;width:var(--w);height:var(--h);display:block}
+.hdr{position:absolute;left:var(--m);right:var(--m);top:var(--m);display:flex;flex-direction:column;overflow:hidden}
+.ttl{height:9mm;line-height:9mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flds{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:0 6mm}
+.fld{height:9mm;display:flex;align-items:flex-end;gap:1.6mm;padding-bottom:1.2mm;min-width:0}
+.lab{flex:none;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1}
+.ul{flex:1;height:.1mm;min-width:3mm}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w);height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-bluebook{font-family:"Plus Jakarta Sans","Avenir Next","Segoe UI",system-ui,sans-serif;color:#2a3042}
+.theme-bluebook .ttl{font-weight:800;font-size:15pt;letter-spacing:-.01em;color:#e8574f;text-transform:lowercase}
+.theme-bluebook .lab{font-weight:700;font-size:7.5pt;color:#e8574f;text-transform:lowercase;letter-spacing:.02em}
+.theme-bluebook .ul{border-bottom:.3mm solid #9dbbe6}
+.theme-bluebook svg text{font-family:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;fill:#e8574f}
+
+</style>
+</head>
+<body>
+<section class="page theme-bluebook" style="--w:279.4mm;--h:215.9mm;--m:10mm;--bg:#fdfeff;--ink:#2a3042"><svg class="sheet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 279.4 215.9" width="279.4mm" height="215.9mm" data-kind="planner" data-w="279.4" data-h="215.9"><g fill="none" stroke="#9dbbe6" stroke-width="0.18" stroke-linecap="butt" stroke-linejoin="round"><path d="M12 45L72.85 45M12 52L72.85 52M12 59L72.85 59M12 66L72.85 66M12 73L72.85 73M12 80L72.85 80M12 87L72.85 87M12 94L72.85 94M12 101L72.85 101M12 108L72.85 108M12 115L72.85 115M76.85 45L137.7 45M76.85 52L137.7 52M76.85 59L137.7 59M76.85 66L137.7 66M76.85 73L137.7 73M76.85 80L137.7 80M76.85 87L137.7 87M76.85 94L137.7 94M76.85 101L137.7 101M76.85 108L137.7 108M76.85 115L137.7 115M141.7 45L202.55 45M141.7 52L202.55 52M141.7 59L202.55 59M141.7 66L202.55 66M141.7 73L202.55 73M141.7 80L202.55 80M141.7 87L202.55 87M141.7 94L202.55 94M141.7 101L202.55 101M141.7 108L202.55 108M141.7 115L202.55 115M206.55 45L267.4 45M206.55 52L267.4 52M206.55 59L267.4 59M206.55 66L267.4 66M206.55 73L267.4 73M206.55 80L267.4 80M206.55 87L267.4 87M206.55 94L267.4 94M206.55 101L267.4 101M206.55 108L267.4 108M206.55 115L267.4 115M12 132.95L72.85 132.95M12 139.95L72.85 139.95M12 146.95L72.85 146.95M12 153.95L72.85 153.95M12 160.95L72.85 160.95M12 167.95L72.85 167.95M12 174.95L72.85 174.95M12 181.95L72.85 181.95M12 188.95L72.85 188.95M12 195.95L72.85 195.95M12 202.95L72.85 202.95M76.85 132.95L137.7 132.95M76.85 139.95L137.7 139.95M76.85 146.95L137.7 146.95M76.85 153.95L137.7 153.95M76.85 160.95L137.7 160.95M76.85 167.95L137.7 167.95M76.85 174.95L137.7 174.95M76.85 181.95L137.7 181.95M76.85 188.95L137.7 188.95M76.85 195.95L137.7 195.95M76.85 202.95L137.7 202.95M141.7 132.95L202.55 132.95M141.7 139.95L202.55 139.95M141.7 146.95L202.55 146.95M141.7 153.95L202.55 153.95M141.7 160.95L202.55 160.95M141.7 167.95L202.55 167.95M141.7 174.95L202.55 174.95M141.7 181.95L202.55 181.95M141.7 188.95L202.55 188.95M141.7 195.95L202.55 195.95M141.7 202.95L202.55 202.95M206.55 132.95L267.4 132.95M206.55 139.95L267.4 139.95M206.55 146.95L267.4 146.95M206.55 153.95L267.4 153.95M206.55 160.95L267.4 160.95M206.55 167.95L267.4 167.95M206.55 174.95L267.4 174.95M206.55 181.95L267.4 181.95M206.55 188.95L267.4 188.95M206.55 195.95L267.4 195.95M206.55 202.95L267.4 202.95"/></g><g fill="none" stroke="#6f9ad6" stroke-width="0.324" stroke-linecap="butt" stroke-linejoin="round"><path d="M10 30L74.85 30M10 117.95L74.85 117.95M10 30L10 117.95M74.85 30L74.85 117.95M10 38L74.85 38M74.85 30L139.7 30M74.85 117.95L139.7 117.95M74.85 30L74.85 117.95M139.7 30L139.7 117.95M74.85 38L139.7 38M139.7 30L204.55 30M139.7 117.95L204.55 117.95M139.7 30L139.7 117.95M204.55 30L204.55 117.95M139.7 38L204.55 38M204.55 30L269.4 30M204.55 117.95L269.4 117.95M204.55 30L204.55 117.95M269.4 30L269.4 117.95M204.55 38L269.4 38M10 117.95L74.85 117.95M10 205.9L74.85 205.9M10 117.95L10 205.9M74.85 117.95L74.85 205.9M10 125.95L74.85 125.95M74.85 117.95L139.7 117.95M74.85 205.9L139.7 205.9M74.85 117.95L74.85 205.9M139.7 117.95L139.7 205.9M74.85 125.95L139.7 125.95M139.7 117.95L204.55 117.95M139.7 205.9L204.55 205.9M139.7 117.95L139.7 205.9M204.55 117.95L204.55 205.9M139.7 125.95L204.55 125.95M204.55 117.95L269.4 117.95M204.55 205.9L269.4 205.9M204.55 117.95L204.55 205.9M269.4 117.95L269.4 205.9M204.55 125.95L269.4 125.95"/></g><text x="12.2" y="35.6" font-size="3.1" text-anchor="start" font-weight="700" dir="auto">Monday</text><text x="77.05" y="35.6" font-size="3.1" text-anchor="start" font-weight="700" dir="auto">Tuesday</text><text x="141.9" y="35.6" font-size="3.1" text-anchor="start" font-weight="700" dir="auto">Wednesday</text><text x="206.75" y="35.6" font-size="3.1" text-anchor="start" font-weight="700" dir="auto">Thursday</text><text x="12.2" y="123.55" font-size="3.1" text-anchor="start" font-weight="700" dir="auto">Friday</text><text x="77.05" y="123.55" font-size="3.1" text-anchor="start" font-weight="700" dir="auto">Saturday</text><text x="141.9" y="123.55" font-size="3.1" text-anchor="start" font-weight="700" dir="auto">Sunday</text><text x="206.75" y="123.55" font-size="3.1" text-anchor="start" font-weight="700" dir="auto">Notes</text></svg><header class="hdr" style="height:18mm"><h1 class="ttl" dir="auto">Week planner</h1><div class="flds" style="--cols:2"><div class="fld"><span class="lab" dir="auto">Week of</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Focus</span><i class="ul"></i></div></div></header></section>
+<script>(function(){function ok(){document.documentElement.setAttribute('data-fit','ok');}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ok,ok);else ok();addEventListener('load',ok);})();</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "calligraphy",
+  "title": "Italic hand practice",
+  "header": ["Name", "Nib", "Date"],
+  "paper": "a4",
+  "pages": 1,
+  "angle": 55,
+  "nib": 2,
+  "xheight": 5,
+  "theme": "bluebook"
+}

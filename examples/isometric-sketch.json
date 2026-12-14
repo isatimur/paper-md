@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "isometric",
+  "title": "Isometric sketch",
+  "paper": "a4",
+  "pages": 1,
+  "theme": "graphite"
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Paper social preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: linear-gradient(160deg, #f1f0ec, #fbfaf7 60%, #efeee9); color: #2a3042; font-family: "Plus Jakarta Sans", "Avenir Next", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; position: relative; }
+  .copy { position: absolute; left: 80px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  h1 { font-weight: 800; font-size: 170px; line-height: .86; letter-spacing: -.055em; color: #e8574f; }
+  p { font-size: 32px; font-weight: 500; line-height: 1.25; letter-spacing: -.01em; max-width: 560px; }
+  .tags { font: 500 19px/1 ui-monospace, "SF Mono", Menlo, monospace; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { background: #fff; border: 2px solid #d7d6cf; padding: 9px 13px; border-radius: 6px; }
+  .s { position: absolute; width: 300px; background: #fff; box-shadow: 0 2px 4px rgba(30,35,50,.1), 0 26px 50px rgba(30,35,50,.2); transform-origin: 50% 100%; bottom: -170px; }
+  .a { left: 640px; transform: rotate(-22deg); } .b { left: 760px; transform: rotate(-12deg); } .c { left: 880px; transform: rotate(-3deg); } .d { left: 1000px; transform: rotate(7deg); }
+  img { width: 100%; display: block; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <h1>paper</h1>
+    <p>Ask for any ruled, grid or dotted paper, get it exact and ready to print.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <div class="s a"><img src="../../site/shots/engineering-graph.jpg" alt=""></div>
+  <div class="s b"><img src="../../site/shots/bullet-dots.jpg" alt=""></div>
+  <div class="s c"><img src="../../site/shots/song-sketchbook.jpg" alt=""></div>
+  <div class="s d"><img src="../../site/shots/italic-practice.jpg" alt=""></div>
+</body>
+</html>

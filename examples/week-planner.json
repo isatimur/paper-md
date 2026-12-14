@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "planner",
+  "title": "Week planner",
+  "header": ["Week of", "Focus"],
+  "paper": "letter",
+  "orientation": "landscape",
+  "pages": 1,
+  "theme": "rosewood"
+}

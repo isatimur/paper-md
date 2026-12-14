@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcddd9;min-height:100vh;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start;padding:32px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14)}
+.page svg{position:absolute;left:0;top:0;width:var(--w);height:var(--h);display:block}
+.hdr{position:absolute;left:var(--m);right:var(--m);top:var(--m);display:flex;flex-direction:column;overflow:hidden}
+.ttl{height:9mm;line-height:9mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flds{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:0 6mm}
+.fld{height:9mm;display:flex;align-items:flex-end;gap:1.6mm;padding-bottom:1.2mm;min-width:0}
+.lab{flex:none;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1}
+.ul{flex:1;height:.1mm;min-width:3mm}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w);height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-engineer{font-family:"IBM Plex Mono","SF Mono",Menlo,ui-monospace,monospace;color:#1d3a2a}
+.theme-engineer .hdr{border:.4mm solid #1f6f43}
+.theme-engineer .ttl{font-weight:600;font-size:10pt;text-transform:uppercase;letter-spacing:.08em;padding:0 2.5mm;border-bottom:.4mm solid #1f6f43;background:#e0f0d8}
+.theme-engineer .flds{gap:0}
+.theme-engineer .fld{padding:0 2.5mm;border-inline-end:.3mm solid #1f6f43}
+.theme-engineer .fld:last-child{border-inline-end:0}
+.theme-engineer .lab{font-weight:600;font-size:6.5pt;text-transform:uppercase;letter-spacing:.1em;color:#1f6f43}
+.theme-engineer .ul{border-bottom:.2mm dotted #1f6f43}
+.theme-engineer svg text{font-family:"IBM Plex Mono",ui-monospace,monospace;fill:#1f6f43;text-transform:uppercase}
+
+</style>
+</head>
+<body>
+<section class="page theme-engineer" style="--w:210mm;--h:297mm;--m:10mm;--bg:#f1f8ec;--ink:#1d3a2a"><svg class="sheet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm" data-kind="cornell" data-w="210" data-h="297" data-measure="y:7.1"><g fill="none" stroke="#93c7a0" stroke-width="0.18" stroke-linecap="butt" stroke-linejoin="round"><path d="M67 244.4H200M67 237.3H200M67 230.2H200M67 223.1H200M67 216H200M67 208.9H200M67 201.8H200M67 194.7H200M67 187.6H200M67 180.5H200M67 173.4H200M67 166.3H200M67 159.2H200M67 152.1H200M67 145H200M67 137.9H200M67 130.8H200M67 123.7H200M67 116.6H200M67 109.5H200M67 102.4H200M67 95.3H200M67 88.2H200M67 81.1H200M67 74H200M67 66.9H200M67 59.8H200M67 52.7H200M67 45.6H200" data-axis="y"/><path d="M10 257.5H200M10 264.6H200M10 271.7H200M10 278.8H200M10 285.9H200"/></g><g fill="none" stroke="#4e9d6c" stroke-width="0.36" stroke-linecap="butt" stroke-linejoin="round"><path d="M10 30L200 30M10 30L10 287M200 30L200 287M10 287L200 287M67 30L67 244.4M10 244.4L200 244.4M67 36L200 36"/></g><text x="12" y="34.2" font-size="2.8" text-anchor="start" font-weight="600" dir="auto">Cues</text><text x="69" y="34.2" font-size="2.8" text-anchor="start" font-weight="600" dir="auto">Notes</text><text x="12" y="248.6" font-size="2.8" text-anchor="start" font-weight="600" dir="auto">Summary</text></svg><header class="hdr" style="height:18mm"><h1 class="ttl" dir="auto">Lecture notes</h1><div class="flds" style="--cols:3"><div class="fld"><span class="lab" dir="auto">Name</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Course</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Date</span><i class="ul"></i></div></div></header></section>
+<section class="page theme-engineer" style="--w:210mm;--h:297mm;--m:10mm;--bg:#f1f8ec;--ink:#1d3a2a"><svg class="sheet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm" data-kind="cornell" data-w="210" data-h="297" data-measure="y:7.1"><g fill="none" stroke="#93c7a0" stroke-width="0.18" stroke-linecap="butt" stroke-linejoin="round"><path d="M67 244.4H200M67 237.3H200M67 230.2H200M67 223.1H200M67 216H200M67 208.9H200M67 201.8H200M67 194.7H200M67 187.6H200M67 180.5H200M67 173.4H200M67 166.3H200M67 159.2H200M67 152.1H200M67 145H200M67 137.9H200M67 130.8H200M67 123.7H200M67 116.6H200M67 109.5H200M67 102.4H200M67 95.3H200M67 88.2H200M67 81.1H200M67 74H200M67 66.9H200M67 59.8H200M67 52.7H200M67 45.6H200" data-axis="y"/><path d="M10 257.5H200M10 264.6H200M10 271.7H200M10 278.8H200M10 285.9H200"/></g><g fill="none" stroke="#4e9d6c" stroke-width="0.36" stroke-linecap="butt" stroke-linejoin="round"><path d="M10 30L200 30M10 30L10 287M200 30L200 287M10 287L200 287M67 30L67 244.4M10 244.4L200 244.4M67 36L200 36"/></g><text x="12" y="34.2" font-size="2.8" text-anchor="start" font-weight="600" dir="auto">Cues</text><text x="69" y="34.2" font-size="2.8" text-anchor="start" font-weight="600" dir="auto">Notes</text><text x="12" y="248.6" font-size="2.8" text-anchor="start" font-weight="600" dir="auto">Summary</text></svg><header class="hdr" style="height:18mm"><h1 class="ttl" dir="auto">Lecture notes</h1><div class="flds" style="--cols:3"><div class="fld"><span class="lab" dir="auto">Name</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Course</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Date</span><i class="ul"></i></div></div></header></section>
+<script>(function(){function ok(){document.documentElement.setAttribute('data-fit','ok');}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ok,ok);else ok();addEventListener('load',ok);})();</script>
+</body>
+</html>

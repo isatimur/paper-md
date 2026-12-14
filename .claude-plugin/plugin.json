@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "paper-md",
+  "displayName": "Paper",
+  "version": "0.1.0",
+  "description": "Ask for any ruled, grid or dotted paper, get it exact and ready to print. Sixteen kinds of true-scale paper, five themes, one print-ready HTML file. Install: /plugin marketplace add isatimur/paper-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/paper-md/",
+  "repository": "https://github.com/isatimur/paper-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

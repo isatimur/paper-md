@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Paper",
+      "description": "Ask for any ruled, grid or dotted paper, get it exact and ready to print.",
+      "skills": ["paper-md"]
+    }
+  ]
+}

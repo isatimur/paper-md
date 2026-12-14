@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "staff",
+  "title": "Song sketchbook",
+  "header": ["Title", "Composer", "Key"],
+  "paper": "a4",
+  "pages": 2,
+  "theme": "bluebook"
+}

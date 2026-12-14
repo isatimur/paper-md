@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bracket sketch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcddd9;min-height:100vh;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start;padding:32px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14)}
+.page svg{position:absolute;left:0;top:0;width:var(--w);height:var(--h);display:block}
+.hdr{position:absolute;left:var(--m);right:var(--m);top:var(--m);display:flex;flex-direction:column;overflow:hidden}
+.ttl{height:9mm;line-height:9mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flds{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:0 6mm}
+.fld{height:9mm;display:flex;align-items:flex-end;gap:1.6mm;padding-bottom:1.2mm;min-width:0}
+.lab{flex:none;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1}
+.ul{flex:1;height:.1mm;min-width:3mm}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w);height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-legal{font-family:"Kalam","Segoe Print","Bradley Hand",cursive;color:#1b2b4b}
+.theme-legal .ttl{font-weight:700;font-size:15pt;color:#1b2b4b}
+.theme-legal .lab{font-weight:700;font-size:9pt;color:#c93c32}
+.theme-legal .ul{border-bottom:.3mm solid #4f7cc2}
+.theme-legal svg text{font-family:"Kalam","Segoe Print",cursive;font-weight:700;fill:#c93c32}
+
+</style>
+</head>
+<body>
+<section class="page theme-legal" style="--w:210mm;--h:297mm;--m:10mm;--bg:#fff6bd;--ink:#1b2b4b"><svg class="sheet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm" data-kind="graph-5mm" data-w="210" data-h="297" data-measure="x:5"><g fill="none" stroke="#7fa3d9" stroke-width="0.15" stroke-linecap="butt" stroke-linejoin="round"><path d="M15 40.5V285.5M25 40.5V285.5M35 40.5V285.5M45 40.5V285.5M55 40.5V285.5M65 40.5V285.5M75 40.5V285.5M85 40.5V285.5M95 40.5V285.5M105 40.5V285.5M115 40.5V285.5M125 40.5V285.5M135 40.5V285.5M145 40.5V285.5M155 40.5V285.5M165 40.5V285.5M175 40.5V285.5M185 40.5V285.5M195 40.5V285.5" data-axis="x"/><path d="M10 45.5H200M10 55.5H200M10 65.5H200M10 75.5H200M10 85.5H200M10 95.5H200M10 105.5H200M10 115.5H200M10 125.5H200M10 135.5H200M10 145.5H200M10 155.5H200M10 165.5H200M10 175.5H200M10 185.5H200M10 195.5H200M10 205.5H200M10 215.5H200M10 225.5H200M10 235.5H200M10 245.5H200M10 255.5H200M10 265.5H200M10 275.5H200M10 285.5H200" data-axis="y"/></g><g fill="none" stroke="#4f7cc2" stroke-width="0.42" stroke-linecap="butt" stroke-linejoin="round"><path d="M10 40.5V285.5M20 40.5V285.5M30 40.5V285.5M40 40.5V285.5M50 40.5V285.5M60 40.5V285.5M70 40.5V285.5M80 40.5V285.5M90 40.5V285.5M100 40.5V285.5M110 40.5V285.5M120 40.5V285.5M130 40.5V285.5M140 40.5V285.5M150 40.5V285.5M160 40.5V285.5M170 40.5V285.5M180 40.5V285.5M190 40.5V285.5M200 40.5V285.5" data-axis="x"/><path d="M10 40.5H200M10 50.5H200M10 60.5H200M10 70.5H200M10 80.5H200M10 90.5H200M10 100.5H200M10 110.5H200M10 120.5H200M10 130.5H200M10 140.5H200M10 150.5H200M10 160.5H200M10 170.5H200M10 180.5H200M10 190.5H200M10 200.5H200M10 210.5H200M10 220.5H200M10 230.5H200M10 240.5H200M10 250.5H200M10 260.5H200M10 270.5H200M10 280.5H200" data-axis="y"/></g></svg><header class="hdr" style="height:27mm"><h1 class="ttl" dir="auto">Bracket sketch</h1><div class="flds" style="--cols:3"><div class="fld"><span class="lab" dir="auto">Name</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Project</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Sheet</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Date</span><i class="ul"></i></div></div></header></section>
+<script>(function(){function ok(){document.documentElement.setAttribute('data-fit','ok');}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ok,ok);else ok();addEventListener('load',ok);})();</script>
+</body>
+</html>

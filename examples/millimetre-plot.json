@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "graph-mm",
+  "title": "Plot paper",
+  "header": ["Name", "Date"],
+  "paper": "a4",
+  "pages": 1,
+  "color": "#d9534f",
+  "weight": 0.08
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "paper-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Ask for any ruled, grid or dotted paper, get it exact and ready to print. Install via /plugin marketplace add isatimur/paper-md or npx skills add isatimur/paper-md.",
+  "plugins": [
+    {
+      "name": "paper-md",
+      "source": "./",
+      "description": "paper-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/paper-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

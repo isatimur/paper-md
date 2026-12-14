@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "tab",
+  "title": "Riff notebook",
+  "header": ["Song", "Tuning", "Tempo"],
+  "paper": "letter",
+  "pages": 1,
+  "theme": "rosewood"
+}

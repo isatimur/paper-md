@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riff notebook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap">
+<style>
+@page{size:215.9mm 279.4mm;margin:0}
+:root{--page-w:215.9mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcddd9;min-height:100vh;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start;padding:32px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14)}
+.page svg{position:absolute;left:0;top:0;width:var(--w);height:var(--h);display:block}
+.hdr{position:absolute;left:var(--m);right:var(--m);top:var(--m);display:flex;flex-direction:column;overflow:hidden}
+.ttl{height:9mm;line-height:9mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flds{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:0 6mm}
+.fld{height:9mm;display:flex;align-items:flex-end;gap:1.6mm;padding-bottom:1.2mm;min-width:0}
+.lab{flex:none;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1}
+.ul{flex:1;height:.1mm;min-width:3mm}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w);height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-bluebook{font-family:"Plus Jakarta Sans","Avenir Next","Segoe UI",system-ui,sans-serif;color:#2a3042}
+.theme-bluebook .ttl{font-weight:800;font-size:15pt;letter-spacing:-.01em;color:#e8574f;text-transform:lowercase}
+.theme-bluebook .lab{font-weight:700;font-size:7.5pt;color:#e8574f;text-transform:lowercase;letter-spacing:.02em}
+.theme-bluebook .ul{border-bottom:.3mm solid #9dbbe6}
+.theme-bluebook svg text{font-family:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;fill:#e8574f}
+
+</style>
+</head>
+<body>
+<section class="page theme-bluebook" style="--w:215.9mm;--h:279.4mm;--m:10mm;--bg:#fdfeff;--ink:#2a3042"><svg class="sheet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215.9 279.4" width="215.9mm" height="279.4mm" data-kind="tab" data-w="215.9" data-h="279.4" data-measure="y:2.4"><g fill="none" stroke="#9dbbe6" stroke-width="0.24" stroke-linecap="butt" stroke-linejoin="round"><path d="M10 30H205.9M10 32.4H205.9M10 34.8H205.9M10 37.2H205.9M10 39.6H205.9M10 42H205.9M10 55.267H205.9M10 57.667H205.9M10 60.067H205.9M10 62.467H205.9M10 64.867H205.9M10 67.267H205.9M10 80.533H205.9M10 82.933H205.9M10 85.333H205.9M10 87.733H205.9M10 90.133H205.9M10 92.533H205.9M10 105.8H205.9M10 108.2H205.9M10 110.6H205.9M10 113H205.9M10 115.4H205.9M10 117.8H205.9M10 131.067H205.9M10 133.467H205.9M10 135.867H205.9M10 138.267H205.9M10 140.667H205.9M10 143.067H205.9M10 156.333H205.9M10 158.733H205.9M10 161.133H205.9M10 163.533H205.9M10 165.933H205.9M10 168.333H205.9M10 181.6H205.9M10 184H205.9M10 186.4H205.9M10 188.8H205.9M10 191.2H205.9M10 193.6H205.9M10 206.867H205.9M10 209.267H205.9M10 211.667H205.9M10 214.067H205.9M10 216.467H205.9M10 218.867H205.9M10 232.133H205.9M10 234.533H205.9M10 236.933H205.9M10 239.333H205.9M10 241.733H205.9M10 244.133H205.9M10 257.4H205.9M10 259.8H205.9M10 262.2H205.9M10 264.6H205.9M10 267H205.9M10 269.4H205.9" data-axis="y"/><path d="M10 30L10 42M205.9 30L205.9 42M10 55.267L10 67.267M205.9 55.267L205.9 67.267M10 80.533L10 92.533M205.9 80.533L205.9 92.533M10 105.8L10 117.8M205.9 105.8L205.9 117.8M10 131.067L10 143.067M205.9 131.067L205.9 143.067M10 156.333L10 168.333M205.9 156.333L205.9 168.333M10 181.6L10 193.6M205.9 181.6L205.9 193.6M10 206.867L10 218.867M205.9 206.867L205.9 218.867M10 232.133L10 244.133M205.9 232.133L205.9 244.133M10 257.4L10 269.4M205.9 257.4L205.9 269.4"/></g><text x="17.68" y="33.72" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="37.32" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="40.92" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="58.987" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="62.587" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="66.187" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="84.253" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="87.853" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="91.453" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="109.52" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="113.12" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="116.72" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="134.787" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="138.387" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="141.987" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="160.053" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="163.653" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="167.253" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="185.32" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="188.92" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="192.52" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="210.587" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="214.187" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="217.787" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="235.853" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="239.453" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="243.053" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text><text x="17.68" y="261.12" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">T</text><text x="17.68" y="264.72" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">A</text><text x="17.68" y="268.32" font-size="4.08" text-anchor="middle" font-weight="700" dir="auto">B</text></svg><header class="hdr" style="height:18mm"><h1 class="ttl" dir="auto">Riff notebook</h1><div class="flds" style="--cols:3"><div class="fld"><span class="lab" dir="auto">Song</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Tuning</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">Tempo</span><i class="ul"></i></div></div></header></section>
+<script>(function(){function ok(){document.documentElement.setAttribute('data-fit','ok');}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ok,ok);else ok();addEventListener('load',ok);})();</script>
+</body>
+</html>

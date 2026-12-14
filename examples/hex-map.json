@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "hex",
+  "title": "Island map",
+  "header": ["Map name", "Scale"],
+  "paper": "a4",
+  "pages": 1,
+  "theme": "engineer"
+}

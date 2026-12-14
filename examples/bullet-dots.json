@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/paper-md/main/schema/paper-md.schema.json",
+  "kind": "dots",
+  "title": "Planning spread",
+  "paper": "a5",
+  "pages": 2,
+  "margin": 8,
+  "theme": "graphite"
+}

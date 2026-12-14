@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دفتر الملاحظات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap">
+<style>
+@page{size:148mm 210mm;margin:0}
+:root{--page-w:148mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcddd9;min-height:100vh;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start;padding:32px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14)}
+.page svg{position:absolute;left:0;top:0;width:var(--w);height:var(--h);display:block}
+.hdr{position:absolute;left:var(--m);right:var(--m);top:var(--m);display:flex;flex-direction:column;overflow:hidden}
+.ttl{height:9mm;line-height:9mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flds{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:0 6mm}
+.fld{height:9mm;display:flex;align-items:flex-end;gap:1.6mm;padding-bottom:1.2mm;min-width:0}
+.lab{flex:none;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1}
+.ul{flex:1;height:.1mm;min-width:3mm}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w);height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-bluebook{font-family:"Plus Jakarta Sans","Avenir Next","Segoe UI",system-ui,sans-serif;color:#2a3042}
+.theme-bluebook .ttl{font-weight:800;font-size:15pt;letter-spacing:-.01em;color:#e8574f;text-transform:lowercase}
+.theme-bluebook .lab{font-weight:700;font-size:7.5pt;color:#e8574f;text-transform:lowercase;letter-spacing:.02em}
+.theme-bluebook .ul{border-bottom:.3mm solid #9dbbe6}
+.theme-bluebook svg text{font-family:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;fill:#e8574f}
+
+</style>
+</head>
+<body>
+<section class="page theme-bluebook" style="--w:148mm;--h:210mm;--m:10mm;--bg:#fdfeff;--ink:#2a3042"><svg class="sheet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 210" width="148mm" height="210mm" data-kind="lined-wide" data-w="148" data-h="210" data-measure="y:8.7"><g fill="none" stroke="#9dbbe6" stroke-width="0.18" stroke-linecap="butt" stroke-linejoin="round"><path d="M10 38.7H138M10 47.4H138M10 56.1H138M10 64.8H138M10 73.5H138M10 82.2H138M10 90.9H138M10 99.6H138M10 108.3H138M10 117H138M10 125.7H138M10 134.4H138M10 143.1H138M10 151.8H138M10 160.5H138M10 169.2H138M10 177.9H138M10 186.6H138M10 195.3H138" data-axis="y"/></g></svg><header class="hdr" style="height:18mm"><h1 class="ttl" dir="auto">دفتر الملاحظات</h1><div class="flds" style="--cols:2"><div class="fld"><span class="lab" dir="auto">الاسم</span><i class="ul"></i></div><div class="fld"><span class="lab" dir="auto">التاريخ</span><i class="ul"></i></div></div></header></section>
+<script>(function(){function ok(){document.documentElement.setAttribute('data-fit','ok');}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ok,ok);else ok();addEventListener('load',ok);})();</script>
+</body>
+</html>
